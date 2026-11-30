@@ -6,8 +6,21 @@
 Body{
   background-color:yellow;
   font-family:"Roboto Condensed";
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
 }
-h1,h2{
+main { 
+  flex:1;
+  width:600px;
+    }
+
+#projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+h1,h2 {
   font-family:"Oswald";
 }
 figure img{
